@@ -1,0 +1,11 @@
+
+# Roblox Studio files
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
